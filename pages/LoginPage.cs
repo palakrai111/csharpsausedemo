@@ -27,8 +27,11 @@ namespace SauceDemo.pages
         /// By loginBtn = By.Id("login-button");
         /// </summary>
             By loginBtn = By.Id("login-button");
-
-            By error = By.CssSelector("h3[data-test='error']");
+        //errormessage testing
+        /// <summary>
+        /// 
+        /// </summary>
+        By error = By.CssSelector("h3[data-test='error']");
 
             public void Login(string user, string pass)
             {
