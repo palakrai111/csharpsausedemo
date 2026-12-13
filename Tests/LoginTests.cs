@@ -42,7 +42,7 @@ namespace SauceDemo.Tests
             public void VerifyNegativeLogin()
             {
             string filePath = "TestData/LoginData.json";
-            var data = JsonReader.ReadLoginData(filePath);
+ var data = JsonReader.ReadLoginData(filePath);
 
             foreach (var login in data)
                 {

@@ -18,7 +18,7 @@ namespace SauceDemo.pages
                 this.driver = driver;
                 common = new CommonMethods(driver);
             }
-
+        //user nmae
             By username = By.Id("user-name");
 
             By password = By.Id("password");
