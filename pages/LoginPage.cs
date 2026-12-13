@@ -20,8 +20,9 @@ namespace SauceDemo.pages
             }
         //user nmae
             By username = By.Id("user-name");
+        //password
 
-            By password = By.Id("password");
+        By password = By.Id("password");
 
             By loginBtn = By.Id("login-button");
 
