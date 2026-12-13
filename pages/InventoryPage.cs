@@ -7,8 +7,11 @@ namespace SauceDemo.pages
 {
     public class InventoryPage
     {
-        
-            IWebDriver driver;
+        /// <summary>
+        /// jj
+        /// jjjlll
+
+        IWebDriver driver;
 
             public InventoryPage(IWebDriver driver)
             {
