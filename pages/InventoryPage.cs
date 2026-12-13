@@ -10,7 +10,8 @@ namespace SauceDemo.pages
         /// <summary>
         /// jj
         /// jjjlll
-
+        ///lllll
+        //////mmm
         IWebDriver driver;
 
             public InventoryPage(IWebDriver driver)
